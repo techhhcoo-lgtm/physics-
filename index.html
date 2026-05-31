@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vivek Singh Rajput Physics Classes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+:root{
+--blue:#0d3475;
+--purple:#6c63ff;
+--gold:#f7b733;
+--orange:#ff7b54;
+--brown:#5a2c17;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(
+180deg,
+#fffdf8,
+#fff4eb,
+#f7f3ff,
+#eef5ff
+);
+overflow-x:hidden;
+color:#3b1f12;
+}
+
+/* BACKGROUND DOODLES */
+
+body::before{
+content:"⚛  F=ma  KE=½mv²  λ=v/f  V=IR  ⚡  sinθ  cosθ  tanθ  PV=nRT";
+position:fixed;
+inset:0;
+font-size:24px;
+font-weight:700;
+opacity:.03;
+pointer-events:none;
+z-index:-1;
+padding:40px;
+line-height:3;
+}
+
+/* NAVBAR */
+
+nav{
+position:sticky;
+top:0;
+z-index:999;
+background:rgba(13,52,117,.95);
+backdrop-filter:blur(12px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 20px;
+box-shadow:0 5px 20px rgba(0,0,0,.12);
+}
+
+.logo{
+font-family:'Baloo 2';
+font-size:30px;
+font-weight:800;
+color:white;
+}
+
+.nav-links{
+display:flex;
+gap:22px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:var(--gold);
+}
+
+.menu-btn{
+display:none;
+font-size:30px;
+color:white;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+max-width:1200px;
+margin:auto;
+padding:60px 30px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:60px;
+}
+
+.hero-left{
+flex:1;
+}
+
+.hero-left h1{
+font-size:72px;
+line-height:1.05;
+font-family:'Baloo 2';
+color:var(--brown);
+}
+
+.hero-left span{
+background:linear-gradient(
+90deg,
+var(--blue),
+var(--purple)
+);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.top-results{
+margin-top:18px;
+background:white;
+padding:14px 18px;
+border-radius:16px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+font-weight:600;
+line-height:1.7;
+}
+
+.hero-left p{
+margin-top:22px;
+font-size:18px;
+line-height:1.9;
+max-width:650px;
+}
+
+.offer{
+display:inline-block;
+margin-top:22px;
+padding:14px 26px;
+border-radius:40px;
+background:linear-gradient(
+90deg,
+var(--orange),
+var(--gold)
+);
+color:white;
+font-weight:700;
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+.hero-buttons{
+margin-top:22px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 28px;
+border-radius:40px;
+background:linear-gradient(
+90deg,
+var(--blue),
+var(--purple)
+);
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.hero-right{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.physics-circle{
+width:360px;
+height:360px;
+border-radius:50%;
+background:linear-gradient(
+135deg,
+#0d3475,
+#6c63ff
+);
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+border:10px solid white;
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+animation:float 4s ease-in-out infinite;
+position:relative;
+}
+
+.physics-circle::before{
+content:"⚛";
+position:absolute;
+top:35px;
+left:55px;
+font-size:34px;
+opacity:.7;
+}
+
+.physics-circle::after{
+content:"⚡";
+position:absolute;
+bottom:35px;
+right:55px;
+font-size:30px;
+opacity:.7;
+}
+
+.physics-circle h2{
+font-size:52px;
+font-family:'Baloo 2';
+}
+
+.physics-circle p{
+margin-top:8px;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-14px);
+}
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.menu-btn{
+display:block;
+}
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+padding:35px 18px 50px;
+gap:30px;
+}
+
+.hero-left,
+.hero-right{
+width:100%;
+}
+
+.hero-left h1{
+font-size:42px;
+}
+
+.hero-left p{
+font-size:15px;
+}
+
+.top-results{
+font-size:14px;
+}
+
+.physics-circle{
+width:250px;
+height:250px;
+}
+
+.physics-circle h2{
+font-size:36px;
+}
+
+.hero-buttons{
+flex-direction:column;
+}
+
+.btn{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+VSR Physics
+</div>
+
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#why">Why Us</a>
+<a href="#courses">Courses</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</div>
+
+<div class="menu-btn">☰</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>
+Master <span>Physics</span><br>
+For JEE & NEET
+</h1>
+
+<div class="top-results">
+🏆 Producing Top JEE Advanced Results – AIR 10, AIR 13 & AIR 33 (2024) | AIR 63 & AIR 69 (2025)
+</div>
+
+<p>
+Concept-based Physics coaching designed to help students build strong fundamentals, master problem solving and achieve excellent ranks in JEE Main, JEE Advanced and NEET.
+</p>
+
+<div class="offer">
+🎉 First 15 Days Free For Class 11 Students
+</div>
+
+<div class="hero-buttons">
+
+<a class="btn" href="https://t.me/vivek2305singh">
+Join Telegram
+</a>
+
+<a class="btn" href="https://youtube.com/@ncertphysics9504">
+Watch YouTube
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="physics-circle">
+
+<h2>PHYSICS</h2>
+
+<p>Vivek Singh Rajput</p>
+
+<p>JEE & NEET Mentor</p>
+
+<p>Concept • Practice • Success</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<style>
+
+section{
+padding:90px 6%;
+}
+
+.section-title{
+text-align:center;
+font-size:52px;
+font-family:'Baloo 2';
+margin-bottom:55px;
+color:#5a2c17;
+}
+
+/* ABOUT */
+
+.teacher{
+display:flex;
+align-items:center;
+gap:60px;
+max-width:1200px;
+margin:auto;
+}
+
+.teacher-image{
+position:relative;
+}
+
+.teacher-image img{
+width:340px;
+border-radius:30px;
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+display:block;
+}
+
+.orbit{
+position:absolute;
+width:60px;
+height:60px;
+background:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+animation:orbitFloat 4s infinite ease-in-out;
+}
+
+.orbit1{
+top:-15px;
+left:-15px;
+}
+
+.orbit2{
+right:-20px;
+top:40%;
+}
+
+.orbit3{
+left:30px;
+bottom:-15px;
+}
+
+@keyframes orbitFloat{
+50%{
+transform:translateY(-10px);
+}
+}
+
+.teacher-content{
+flex:1;
+}
+
+.teacher-content h2{
+font-size:48px;
+font-family:'Baloo 2';
+background:linear-gradient(
+90deg,
+#0d3475,
+#6c63ff
+);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:15px;
+}
+
+.teacher-content p{
+line-height:1.9;
+margin-bottom:18px;
+}
+
+.mentor-highlights{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:16px;
+margin-top:25px;
+}
+
+.highlight{
+background:white;
+padding:18px;
+border-radius:18px;
+display:flex;
+align-items:center;
+gap:12px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.highlight span{
+font-size:24px;
+}
+
+.highlight p{
+margin:0;
+font-weight:600;
+}
+
+/* WHY US */
+
+.why-slider{
+display:flex;
+gap:22px;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+padding-bottom:15px;
+scrollbar-width:none;
+}
+
+.why-slider::-webkit-scrollbar{
+display:none;
+}
+
+.why-card{
+min-width:300px;
+max-width:300px;
+scroll-snap-align:start;
+background:white;
+padding:28px;
+border-radius:24px;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+position:relative;
+overflow:hidden;
+transition:.3s;
+}
+
+.why-card:hover{
+transform:translateY(-8px);
+}
+
+.why-card::before{
+content:"";
+position:absolute;
+width:160px;
+height:160px;
+border-radius:50%;
+background:linear-gradient(
+135deg,
+rgba(108,99,255,.15),
+rgba(247,183,51,.15)
+);
+top:-50px;
+right:-50px;
+}
+
+.why-card h3{
+color:#0d3475;
+margin-bottom:12px;
+font-size:22px;
+}
+
+.why-card p{
+line-height:1.8;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+section{
+padding:65px 18px;
+}
+
+.section-title{
+font-size:36px;
+margin-bottom:35px;
+}
+
+.teacher{
+flex-direction:column;
+text-align:center;
+gap:35px;
+}
+
+.teacher-image img{
+width:100%;
+max-width:280px;
+}
+
+.teacher-content h2{
+font-size:34px;
+}
+
+.mentor-highlights{
+grid-template-columns:1fr;
+}
+
+.why-card{
+min-width:280px;
+max-width:280px;
+}
+
+}
+
+</style>
+
+<section id="about">
+
+<h2 class="section-title">
+Meet Your Physics Mentor
+</h2>
+
+<div class="teacher">
+
+<div class="teacher-image">
+
+<img src="teacher.jpg" alt="Vivek Singh Rajput">
+
+<div class="orbit orbit1">⚛</div>
+<div class="orbit orbit2">📐</div>
+<div class="orbit orbit3">⚡</div>
+
+</div>
+
+<div class="teacher-content">
+
+<h2>Vivek Singh Rajput</h2>
+
+<p>
+With years of experience mentoring JEE and NEET aspirants, Vivek Singh Rajput Sir has helped students transform Physics from a difficult subject into one of their strongest scoring subjects.
+</p>
+
+<p>
+His teaching focuses on concept clarity, real-life visualisation, advanced problem-solving methods and smart exam strategies that help students perform confidently in competitive examinations.
+</p>
+
+<div class="mentor-highlights">
+
+<div class="highlight">
+<span>🎯</span>
+<p>Personal Mentorship</p>
+</div>
+
+<div class="highlight">
+<span>📚</span>
+<p>Concept Building</p>
+</div>
+
+<div class="highlight">
+<span>📝</span>
+<p>Daily DPP Practice</p>
+</div>
+
+<div class="highlight">
+<span>🚀</span>
+<p>Rank Improvement Strategy</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WHY US -->
+
+<section id="why">
+
+<h2 class="section-title">
+What Makes His Teaching Different?
+</h2>
+
+<div class="why-slider">
+
+<div class="why-card">
+<h3>⚛ Concept Based Learning</h3>
+<p>
+Understand Physics from the roots and build crystal-clear fundamentals.
+</p>
+</div>
+
+<div class="why-card">
+<h3>📝 Daily DPP Practice</h3>
+<p>
+Structured daily assignments to improve speed, accuracy and confidence.
+</p>
+</div>
+
+<div class="why-card">
+<h3>❓ Doubt Solving Support</h3>
+<p>
+Regular doubt sessions to ensure no concept remains unclear.
+</p>
+</div>
+
+<div class="why-card">
+<h3>🎯 Personal Mentorship</h3>
+<p>
+Individual guidance, planning and exam strategy for every student.
+</p>
+</div>
+
+<div class="why-card">
+<h3>📚 Chapter Wise Worksheets</h3>
+<p>
+Extensive practice material from basic to advanced level.
+</p>
+</div>
+
+<div class="why-card">
+<h3>🚀 Revision & Test Series</h3>
+<p>
+Regular revision programs and mock tests for maximum performance.
+</p>
+</div>
+
+<div class="why-card">
+<h3>📈 Progress Tracking</h3>
+<p>
+Performance analysis and continuous improvement monitoring.
+</p>
+</div>
+
+<div class="why-card">
+<h3>🏆 Competitive Exam Focus</h3>
+<p>
+Special preparation strategy for JEE Main, JEE Advanced and NEET.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- COURSES -->
+
+<style>
+
+.courses-grid{
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.course-card{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+position:relative;
+overflow:hidden;
+transition:.3s;
+}
+
+.course-card:hover{
+transform:translateY(-8px);
+}
+
+.course-card::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:6px;
+background:linear-gradient(
+90deg,
+#0d3475,
+#6c63ff,
+#f7b733,
+#ff7b54
+);
+}
+
+.course-icon{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.course-card h3{
+color:#0d3475;
+margin-bottom:15px;
+font-size:24px;
+}
+
+.course-card p{
+line-height:1.8;
+margin-bottom:15px;
+}
+
+.course-card ul{
+list-style:none;
+}
+
+.course-card li{
+margin-bottom:10px;
+font-weight:500;
+}
+
+/* VIDEO */
+
+.video-box{
+max-width:1000px;
+margin:auto;
+background:white;
+padding:25px;
+border-radius:30px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+text-align:center;
+}
+
+.video-box img{
+width:100%;
+border-radius:20px;
+display:block;
+}
+
+.video-box p{
+margin-top:15px;
+font-weight:500;
+}
+
+/* REVIEWS */
+
+.review-slider{
+display:flex;
+gap:22px;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+padding-bottom:10px;
+scrollbar-width:none;
+}
+
+.review-slider::-webkit-scrollbar{
+display:none;
+}
+
+.review-card{
+min-width:320px;
+max-width:320px;
+background:white;
+padding:28px;
+border-radius:25px;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+scroll-snap-align:start;
+}
+
+.review-card:hover{
+transform:translateY(-6px);
+}
+
+.stars{
+font-size:24px;
+margin-bottom:15px;
+}
+
+.review-card p{
+line-height:1.9;
+margin-bottom:15px;
+}
+
+.review-card h4{
+color:#0d3475;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.courses-grid{
+grid-template-columns:1fr;
+}
+
+.course-card{
+padding:24px;
+}
+
+.review-card{
+min-width:280px;
+max-width:280px;
+}
+
+.video-box{
+padding:15px;
+}
+
+}
+
+</style>
+
+<section id="courses">
+
+<h2 class="section-title">
+Courses Offered
+</h2>
+
+<div class="courses-grid">
+
+<div class="course-card">
+
+<div class="course-icon">📘</div>
+
+<h3>Class 11 JEE / NEET</h3>
+
+<p>
+Build strong fundamentals with concept-based learning,
+DPPs, worksheets and regular tests.
+</p>
+
+<ul>
+<li>✔ Complete Theory</li>
+<li>✔ Daily Practice</li>
+<li>✔ Doubt Solving</li>
+<li>✔ Weekly Tests</li>
+</ul>
+
+</div>
+
+<div class="course-card">
+
+<div class="course-icon">📗</div>
+
+<h3>Class 12 JEE / NEET</h3>
+
+<p>
+Board + Competitive preparation with advanced problems,
+revision strategy and exam-oriented practice.
+</p>
+
+<ul>
+<li>✔ Advanced Problems</li>
+<li>✔ PYQ Discussion</li>
+<li>✔ Test Series</li>
+<li>✔ Mentorship</li>
+</ul>
+
+</div>
+
+<div class="course-card">
+
+<div class="course-icon">🚀</div>
+
+<h3>Dropper Batch</h3>
+
+<p>
+Specially designed for repeaters aiming for top ranks in
+JEE Main, JEE Advanced and NEET.
+</p>
+
+<ul>
+<li>✔ Full Syllabus Revision</li>
+<li>✔ Daily Tests</li>
+<li>✔ Strategy Sessions</li>
+<li>✔ Rank Improvement</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- VIDEO -->
+
+<section id="videos">
+
+<h2>Latest Lecture</h2>
+
+<br>
+
+<div style="text-align:center;">
+
+<a href="https://youtu.be/25FwxjOtZLY" target="_blank">
+
+<img src="https://img.youtube.com/vi/25FwxjOtZLY/hqdefault.jpg"
+style="width:80%; max-width:900px; border-radius:10px;">
+
+</a>
+
+<p>Click the video to watch on YouTube</p>
+
+</div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section id="reviews">
+
+<h2 class="section-title">
+What Students Say
+</h2>
+
+<div class="review-slider">
+
+<div class="review-card">
+
+<div class="stars">⭐⭐⭐⭐⭐</div>
+
+<p>
+Physics used to be my weakest subject. After joining Sir's
+classes I started understanding concepts clearly and solving
+questions confidently.
+</p>
+
+<h4>— JEE Aspirant</h4>
+
+</div>
+
+<div class="review-card">
+
+<div class="stars">⭐⭐⭐⭐⭐</div>
+
+<p>
+The DPPs, worksheets and doubt solving sessions helped me
+improve both speed and accuracy in exams.
+</p>
+
+<h4>— NEET Student</h4>
+
+</div>
+
+<div class="review-card">
+
+<div class="stars">⭐⭐⭐⭐⭐</div>
+
+<p>
+The best thing is the way concepts are explained through
+visualisation and practical examples.
+</p>
+
+<h4>— Class 12 Student</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<style>
+
+.contact-box{
+max-width:1200px;
+margin:auto;
+background:white;
+padding:40px;
+border-radius:30px;
+display:grid;
+grid-template-columns:1.4fr 1fr;
+gap:30px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.contact-box input,
+.contact-box textarea{
+width:100%;
+padding:15px;
+border:none;
+outline:none;
+background:#f4f7ff;
+border-radius:15px;
+margin-bottom:15px;
+font-size:16px;
+font-family:'Poppins',sans-serif;
+}
+
+.contact-box button{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+background:linear-gradient(
+90deg,
+#0d3475,
+#6c63ff
+);
+color:white;
+font-size:16px;
+font-weight:600;
+}
+
+.contact-info{
+display:flex;
+flex-direction:column;
+justify-content:center;
+gap:15px;
+}
+
+.contact-info h3{
+font-size:30px;
+color:#0d3475;
+margin-bottom:10px;
+}
+
+.contact-info p{
+font-size:17px;
+line-height:1.7;
+}
+
+/* TELEGRAM */
+
+.telegram-box{
+max-width:1200px;
+margin:auto;
+position:relative;
+overflow:hidden;
+background:linear-gradient(
+135deg,
+#0d3475,
+#6c63ff,
+#5a2c17
+);
+padding:70px 30px;
+border-radius:35px;
+text-align:center;
+color:white;
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.telegram-box h2{
+font-size:48px;
+font-family:'Baloo 2';
+margin-bottom:15px;
+}
+
+.telegram-box p{
+max-width:700px;
+margin:auto;
+line-height:1.9;
+font-size:18px;
+}
+
+.telegram-btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 35px;
+border-radius:40px;
+background:white;
+color:#0d3475;
+font-weight:700;
+text-decoration:none;
+}
+
+.telegram-doodle,
+.telegram-doodle2{
+position:absolute;
+font-size:60px;
+opacity:.15;
+}
+
+.telegram-doodle{
+top:20px;
+left:25px;
+}
+
+.telegram-doodle2{
+bottom:20px;
+right:25px;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:80px;
+background:linear-gradient(
+90deg,
+#5a2c17,
+#0d3475,
+#6c63ff
+);
+padding:50px 20px;
+text-align:center;
+color:white;
+}
+
+footer h3{
+font-size:34px;
+font-family:'Baloo 2';
+margin-bottom:10px;
+}
+
+footer p{
+margin-top:10px;
+}
+
+/* WHATSAPP */
+
+.whatsapp-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#25D366;
+color:white;
+font-size:30px;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+z-index:999;
+animation:whatsappPulse 2s infinite;
+}
+
+@keyframes whatsappPulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.1);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.contact-box{
+grid-template-columns:1fr;
+padding:22px;
+}
+
+.contact-info{
+text-align:center;
+}
+
+.contact-info h3{
+font-size:26px;
+}
+
+.telegram-box{
+padding:50px 20px;
+}
+
+.telegram-box h2{
+font-size:32px;
+}
+
+.telegram-box p{
+font-size:15px;
+}
+
+footer h3{
+font-size:26px;
+}
+
+.whatsapp-btn{
+width:58px;
+height:58px;
+font-size:26px;
+}
+
+}
+
+</style>
+
+<section id="contact">
+
+<h2 class="section-title">
+Contact Us
+</h2>
+
+<div class="contact-box">
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Your Email"
+required>
+
+<textarea
+rows="5"
+placeholder="Your Message"></textarea>
+
+<button type="submit">
+Send Message 🚀
+</button>
+
+</form>
+
+<div class="contact-info">
+
+<h3>Get In Touch</h3>
+
+<p>📞 +91 9670050044</p>
+
+<p>📧 Vivekkr.singh89@gmail.com</p>
+
+<p>📚 JEE | NEET Physics Mentorship</p>
+
+<p>🎯 Personal Guidance & Doubt Support</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TELEGRAM -->
+
+<section>
+
+<div class="telegram-box">
+
+<div class="telegram-doodle">⚛</div>
+<div class="telegram-doodle2">⚡</div>
+
+<h2>
+Join Our Physics Community
+</h2>
+
+<p>
+Get DPPs, Notes, Updates, Important Questions,
+Exam Strategies and Physics Discussions directly on Telegram.
+</p>
+
+<a
+href="https://t.me/vivek2305singh"
+class="telegram-btn">
+Join Telegram
+</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>
+Vivek Singh Rajput Physics Classes
+</h3>
+
+<p>
+Concept Based Learning • JEE • NEET
+</p>
+
+<p>
+Helping Students Build Strong Physics Fundamentals
+</p>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+<!-- WHATSAPP -->
+
+<a
+href="https://wa.me/919670050044"
+class="whatsapp-btn">
+💬
+</a>
+
+<!-- MOBILE MENU -->
+
+<script>
+
+const menuBtn = document.querySelector(".menu-btn");
+const navLinks = document.querySelector(".nav-links");
+
+menuBtn.addEventListener("click",()=>{
+
+if(navLinks.style.display==="flex"){
+
+navLinks.style.display="none";
+
+}else{
+
+navLinks.style.display="flex";
+navLinks.style.flexDirection="column";
+navLinks.style.position="absolute";
+navLinks.style.top="70px";
+navLinks.style.right="15px";
+navLinks.style.background="#0d3475";
+navLinks.style.padding="18px";
+navLinks.style.borderRadius="15px";
+navLinks.style.gap="15px";
+navLinks.style.boxShadow="0 10px 25px rgba(0,0,0,.2)";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
+
